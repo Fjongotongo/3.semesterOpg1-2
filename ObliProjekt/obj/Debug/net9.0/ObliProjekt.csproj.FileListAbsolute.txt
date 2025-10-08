@@ -1,0 +1,11 @@
+C:\Users\marti\OneDrive\Skrivebord\Programmering og teknologi\ObligatoriskeOpgaver\ObliProjekt\bin\Debug\net9.0\ObliProjekt.deps.json
+C:\Users\marti\OneDrive\Skrivebord\Programmering og teknologi\ObligatoriskeOpgaver\ObliProjekt\bin\Debug\net9.0\ObliProjekt.dll
+C:\Users\marti\OneDrive\Skrivebord\Programmering og teknologi\ObligatoriskeOpgaver\ObliProjekt\bin\Debug\net9.0\ObliProjekt.pdb
+C:\Users\marti\OneDrive\Skrivebord\Programmering og teknologi\ObligatoriskeOpgaver\ObliProjekt\obj\Debug\net9.0\ObliProjekt.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\marti\OneDrive\Skrivebord\Programmering og teknologi\ObligatoriskeOpgaver\ObliProjekt\obj\Debug\net9.0\ObliProjekt.AssemblyInfoInputs.cache
+C:\Users\marti\OneDrive\Skrivebord\Programmering og teknologi\ObligatoriskeOpgaver\ObliProjekt\obj\Debug\net9.0\ObliProjekt.AssemblyInfo.cs
+C:\Users\marti\OneDrive\Skrivebord\Programmering og teknologi\ObligatoriskeOpgaver\ObliProjekt\obj\Debug\net9.0\ObliProjekt.csproj.CoreCompileInputs.cache
+C:\Users\marti\OneDrive\Skrivebord\Programmering og teknologi\ObligatoriskeOpgaver\ObliProjekt\obj\Debug\net9.0\ObliProjekt.dll
+C:\Users\marti\OneDrive\Skrivebord\Programmering og teknologi\ObligatoriskeOpgaver\ObliProjekt\obj\Debug\net9.0\refint\ObliProjekt.dll
+C:\Users\marti\OneDrive\Skrivebord\Programmering og teknologi\ObligatoriskeOpgaver\ObliProjekt\obj\Debug\net9.0\ObliProjekt.pdb
+C:\Users\marti\OneDrive\Skrivebord\Programmering og teknologi\ObligatoriskeOpgaver\ObliProjekt\obj\Debug\net9.0\ref\ObliProjekt.dll
